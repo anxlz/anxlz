@@ -3,14 +3,12 @@
 <p align="center">
   <a href="https://anxlz.vercel.app/">
     <img
-      src="https://api.microlink.io/?url=https%3A%2F%2Fanxlz.vercel.app%2F&screenshot=true&screenshot.fullPage=true&meta=false&embed=screenshot.url"
+      src="https://api.microlink.io/?url=https%3A%2F%2Fanxlz.vercel.app&screenshot&meta=false&embed=screenshot.url"
       width="100%"
       alt="AnxiL Portfolio Preview"
     />
   </a>
 </p>
-
-
 
 ## Skills
 
