@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://anxlz.vercel.app/">
     <img
-      src="https://image.thum.io/get/width/1200/wait/10/fullpage/https://anxlz.vercel.app/?fresh=3"
+      src="https://image.thum.io/get/width/1200/maxAge/0/wait/5/fullpage/https://anxlz.vercel.app/"
       width="100%"
       alt="AnxiL Portfolio Preview"
     />
