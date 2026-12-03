@@ -1,10 +1,11 @@
 ## Portfolio
 
 <p align="center">
-  <a href="https://anxlz.vercel.app/" target="_blank">
-    <img src="./assets/website-preview.png" alt="AnxiL Portfolio Preview" width="100%" />
+  <a href="https://anxlz.vercel.app/">
+    <img src="https://image.thum.io/get/width/1200/fullpage/https://anxlz.vercel.app/" width="100%" alt="Portfolio Preview" />
   </a>
 </p>
+
 ## Skills
 
 <p>
