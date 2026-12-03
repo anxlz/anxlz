@@ -1,5 +1,11 @@
-## Skills
+## Portfolio
 
+<p align="center">
+  <a href="https://anxlz.vercel.app/" target="_blank">
+    <img src="./assets/website-preview.png" alt="AnxiL Portfolio Preview" width="100%" />
+  </a>
+</p>
+## Skills
 
 <p>
   <strong>Languages</strong><br>
