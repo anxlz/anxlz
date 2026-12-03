@@ -2,7 +2,11 @@
 
 <p align="center">
   <a href="https://anxlz.vercel.app/">
-    <img src="https://image.thum.io/get/width/1200/fullpage/https://anxlz.vercel.app/" width="100%" alt="Portfolio Preview" />
+    <img
+      src="https://image.thum.io/get/width/1200/wait/5/fullpage/https://anxlz.vercel.app/"
+      width="100%"
+      alt="AnxiL Portfolio Preview"
+    />
   </a>
 </p>
 
