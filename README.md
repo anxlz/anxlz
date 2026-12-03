@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://anxlz.vercel.app/">
     <img
-      src="https://api.microlink.io/?url=https%3A%2F%2Fanxlz.vercel.app%2F&screenshot=true&screenshot.fullPage=true&meta=false&force=true&embed=screenshot.url"
+      src="https://iad.microlink.io/t69MmqVd7k-al_3QFYZO6PoBx4H4LOtQyrt1j6_P844t4buGCdTrnoReDDL70NnKoOTSa6ObTbcVyeP9G-t6FA.png"
       width="100%"
       alt="AnxiL Portfolio Preview"
     />
