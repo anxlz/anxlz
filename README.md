@@ -45,6 +45,9 @@
   <img src="https://img.shields.io/badge/upstash-%2300E9A3.svg?style=for-the-badge&logo=upstash&logoColor=black" />
   <img src="https://img.shields.io/badge/graphql-%23E10098.svg?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/rest_api-%23000000.svg?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/zod-%233E67B1.svg?style=for-the-badge&logo=zod&logoColor=white" />
+  <img src="https://img.shields.io/badge/argon2-%23000000.svg?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/bcrypt-%23000000.svg?style=for-the-badge&logo=letsencrypt&logoColor=white" />
   <img src="https://img.shields.io/badge/discord.js-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-%23000000.svg?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
 </p>
