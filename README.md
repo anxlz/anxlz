@@ -49,7 +49,6 @@
   <img src="https://img.shields.io/badge/argon2-%23000000.svg?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/bcrypt-%23000000.svg?style=for-the-badge&logo=letsencrypt&logoColor=white" />
   <img src="https://img.shields.io/badge/discord.js-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-%23000000.svg?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
 </p>
 
 <p>
@@ -77,6 +76,7 @@
   <img src="https://img.shields.io/badge/hugging_face-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=white" />
   <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/jupyter-%23F37626.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-%23000000.svg?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
 </p>
 
 <p>
